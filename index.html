@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>테크매치 TechMatch — AI 기반 양방향 기술이전 거래 서비스</title>
+<meta name="description" content="중소제조기업의 기술적 문제를 전문가가 진단하고, 대학 산학협력단 TLO가 보유한 연구개발 완료 기술을 AI가 분석·매칭하는 양방향 기술이전 거래 플랫폼.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b59ff'/%3E%3Cpath d='M10 16h12M17 11l5 5-5 5' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="home">
+<a class="skip" href="#main" style="position:absolute;left:-9999px">본문 바로가기</a>
+<header data-site-header></header>
+
+<main id="main">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="wrap hero__inner">
+      <div>
+        <span class="eyebrow">AI 기반 양방향 기술이전 거래</span>
+        <h1>기업의 기술 문제에<br><em>이미 완성된 기술</em>을<br>정확히 연결합니다</h1>
+        <p class="hero__lead">
+          테크매치는 연구역량을 갖춘 중소제조기업의 기술수요와 대학 산학협력단 TLO의 공급기술을
+          <strong>전문가 진단 → AI 분석 → AI 매칭</strong> 3단계로 연결하는 기술이전 거래 플랫폼입니다.
+          탐색이 아니라 <strong>진단에서 시작</strong>합니다.
+        </p>
+        <div class="hero__actions">
+          <a class="btn btn--lg" href="matching.html">AI 매칭 결과 보기</a>
+          <a class="btn btn--ghost btn--lg" href="#process">이용 절차 확인</a>
+        </div>
+        <div class="hero__meta">
+          <div><strong>7<span style="font-size:.8rem;color:var(--muted);font-weight:600">개</span></strong>등록 기술수요</div>
+          <div><strong>10<span style="font-size:.8rem;color:var(--muted);font-weight:600">건</span></strong>공급기술 (8개 대학)</div>
+          <div><strong>86<span style="font-size:.8rem;color:var(--muted);font-weight:600">%</span></strong>매칭 성사율</div>
+          <div><strong>9.4<span style="font-size:.8rem;color:var(--muted);font-weight:600">일</span></strong>평균 매칭 소요</div>
+        </div>
+      </div>
+
+      <!-- 매칭 시각화 -->
+      <div class="match-visual" aria-hidden="true">
+        <div class="match-visual__head">
+          <span>AI Matching Engine</span>
+          <span class="badge badge--ok">실시간</span>
+        </div>
+        <div class="mv-doc mv-doc--demand">
+          <div class="icon-chip" style="width:34px;height:34px;border-radius:9px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+          <div style="flex:1;min-width:0">
+            <span class="mv-doc__label">기술수요신청서</span>
+            <div class="mv-doc__title">브레이크 브래킷 도금 내식성 확보</div>
+            <div class="mv-doc__meta">한성정밀(주) · 자동차부품 · TRL 4 → 7</div>
+          </div>
+        </div>
+        <div class="mv-connector">
+          <div class="mv-connector__line"></div>
+          <span class="mv-score"><i></i>적합도 84.6</span>
+        </div>
+        <div class="mv-doc mv-doc--supply">
+          <div class="icon-chip icon-chip--teal" style="width:34px;height:34px;border-radius:9px"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></div>
+          <div style="flex:1;min-width:0">
+            <span class="mv-doc__label">공급기술설명서</span>
+            <div class="mv-doc__title">무전해 Ni-P/나노세라믹 복합 피막</div>
+            <div class="mv-doc__meta">한빛대 산학협력단 · TRL 7 · 특허 2건</div>
+          </div>
+        </div>
+        <div class="mv-bars">
+          <div class="mv-bar">
+            <div class="mv-bar__top"><span>기술 적합도</span><span>88</span></div>
+            <div class="mv-bar__track"><div class="mv-bar__fill" style="width:88%"></div></div>
+          </div>
+          <div class="mv-bar">
+            <div class="mv-bar__top"><span>기술성숙도 적합성</span><span>94</span></div>
+            <div class="mv-bar__track"><div class="mv-bar__fill" style="width:94%"></div></div>
+          </div>
+          <div class="mv-bar">
+            <div class="mv-bar__top"><span>시장성</span><span>79</span></div>
+            <div class="mv-bar__track"><div class="mv-bar__fill mv-bar__fill--teal" style="width:79%"></div></div>
+          </div>
+          <div class="mv-bar">
+            <div class="mv-bar__top"><span>사업성</span><span>74</span></div>
+            <div class="mv-bar__track"><div class="mv-bar__fill mv-bar__fill--teal" style="width:74%"></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 문제 정의 ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">왜 테크매치인가</span>
+        <h2>기술은 넘치는데, 필요한 기술을 찾지 못합니다</h2>
+        <p class="lead">
+          대학에는 이미 연구개발이 끝난 기술이 쌓여 있고, 중소제조기업에는 해결되지 않은 공정 문제가 있습니다.
+          문제는 <strong>양쪽의 언어와 기준이 다르다</strong>는 점입니다.
+        </p>
+      </div>
+      <div class="grid g3">
+        <article class="card card--hover">
+          <div class="card__head">
+            <div class="icon-chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg></div>
+            <span class="badge badge--risk">수요기업 측</span>
+          </div>
+          <h3 class="card__title">"어떤 기술이 필요한지 모른다"</h3>
+          <p style="font-size:.9rem;margin-bottom:0">
+            현상(불량·납기·원가)은 알지만 원인과 해결 수단을 특정하지 못합니다. 검색 키워드로는 대학의 기술명세서에 도달할 수 없습니다.
+          </p>
+        </article>
+        <article class="card card--hover">
+          <div class="card__head">
+            <div class="icon-chip icon-chip--teal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22 10L12 5 2 10l10 5 10-5z"/><path d="M6 12.5V17c0 1.7 2.7 3 6 3s6-1.3 6-3v-4.5"/></svg></div>
+            <span class="badge badge--risk">공급기관 측</span>
+          </div>
+          <h3 class="card__title">"우리 기술이 어디에 필요한지 모른다"</h3>
+          <p style="font-size:.9rem;margin-bottom:0">
+            TLO는 기술성숙도와 특허는 관리하지만, 특정 기업의 공정 문제와의 접점은 파악하기 어렵습니다. 수요 발굴이 병목입니다.
+          </p>
+        </article>
+        <article class="card card--hover">
+          <div class="card__head">
+            <div class="icon-chip icon-chip--violet"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg></div>
+            <span class="badge badge--brand">테크매치 해법</span>
+          </div>
+          <h3 class="card__title">진단으로 언어를 통일한다</h3>
+          <p style="font-size:.9rem;margin-bottom:0">
+            기술이전거래 전문가가 문제를 구조화하고, AI가 양측 문서를 같은 기준의 벡터·평가축으로 정규화한 뒤 적합도 순으로 연결합니다.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 양방향 구조 ================= -->
+  <section class="section section--alt" id="difference">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">양방향 구조</span>
+        <h2>수요와 공급이 각자의 문서를 만들고, AI가 그 사이를 잇습니다</h2>
+        <p class="lead">
+          기존 기술거래 플랫폼은 공급기술 목록을 검색하는 방식입니다.
+          테크매치는 <strong>수요 진단 → 신청서 → 분석 → 매칭</strong>이 하나의 흐름으로 이어집니다.
+        </p>
+      </div>
+
+      <div class="bidirectional">
+        <article class="bi-card bi-card--demand">
+          <div class="flex" style="margin-bottom:10px">
+            <span class="badge badge--brand">기술 수요자</span>
+            <span style="font-size:.78rem;color:var(--muted)">연구역량 보유 중소제조기업</span>
+          </div>
+          <h3 style="font-size:1.05rem">기술수요신청서</h3>
+          <ul class="bi-list">
+            <li>전문가 현장 수요진단 후 작성 <span class="badge badge--plain" style="font-size:.66rem">권장</span></li>
+            <li>기업이 직접 작성 후 업로드</li>
+            <li>핵심 키워드만 입력하면 <strong>AI가 초안 자동 작성</strong></li>
+            <li>불량 현상·목표 스펙·제약 조건 명시</li>
+          </ul>
+          <a class="btn btn--ghost btn--sm" href="demands.html" style="margin-top:14px">수요신청서 보기</a>
+        </article>
+
+        <div class="bi-center" aria-hidden="true">
+          <div class="bi-center__core">AI<br>MATCH</div>
+        </div>
+
+        <article class="bi-card bi-card--supply">
+          <div class="flex" style="margin-bottom:10px">
+            <span class="badge badge--teal">기술 공급자</span>
+            <span style="font-size:.78rem;color:var(--muted)">대학 산학협력단 TLO</span>
+          </div>
+          <h3 style="font-size:1.05rem">공급기술설명서</h3>
+          <ul class="bi-list">
+            <li>연구개발 완료 기술 등록</li>
+            <li>핵심 키워드 기반 <strong>AI 초안 작성</strong> 지원</li>
+            <li>AI가 기술성·성숙도·시장성·사업성 평가</li>
+            <li>특허·TRL 근거·라이선스 조건 명시</li>
+          </ul>
+          <a class="btn btn--teal btn--sm" href="supplies.html" style="margin-top:14px">공급기술 보기</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 4단계 절차 ================= -->
+  <section class="section" id="process">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">이용 절차</span>
+        <h2>4단계로 기술이전 후보를 좁힙니다</h2>
+        <p class="lead">각 단계는 독립적으로 진행 가능하며, 진단 없이 직접 신청서를 올리는 것도 지원합니다.</p>
+      </div>
+
+      <div class="flow">
+        <article class="flow__item flow__item--accent">
+          <div class="flow__num">1</div>
+          <h4>전문가 수요진단</h4>
+          <p>기술이전거래 전문가가 현장을 방문해 증상·원인·보유 역량을 분리 진단하고, 실제 수요를 재정의합니다.</p>
+        </article>
+        <article class="flow__item flow__item--accent">
+          <div class="flow__num">2</div>
+          <h4>신청서·설명서 등록</h4>
+          <p>기업은 기술수요신청서를, TLO는 공급기술설명서를 등록합니다. AI 초안 작성과 파일 업로드를 모두 지원합니다.</p>
+        </article>
+        <article class="flow__item">
+          <div class="flow__num">3</div>
+          <h4>AI 분석·평가</h4>
+          <p>신청서는 과제 유형·핵심 요구로 구조화하고, 설명서는 기술성·성숙도·시장성·사업성 4축으로 평가합니다.</p>
+        </article>
+        <article class="flow__item flow__item--supply">
+          <div class="flow__num">4</div>
+          <h4>AI 매칭·협의</h4>
+          <p>6개 축 가중합으로 적합도를 산출하고 등급(A~D)과 근거·리스크를 제시해 실시협의 우선순위를 정합니다.</p>
+        </article>
+      </div>
+
+      <div class="callout callout--info" style="margin-top:26px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+        <div><strong>전문가 진단은 선택이 아니라 출발점입니다.</strong> 진단이 없으면 기업이 인식한 증상이 곧 요구사항으로 고정되어, 실제 원인과 다른 기술이 매칭될 위험이 커집니다. 본 데모에서도 전문가 진단을 거친 4건이 더 높은 매칭 적합도를 보입니다.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= AI 분석·매칭 ================= -->
+  <section class="section section--dark" id="ai">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow eyebrow--dark">AI 분석부 · AI 매칭부</span>
+        <h2>점수는 어떻게 만들어지는가</h2>
+        <p class="lead" style="color:#a9b6cd">
+          매칭은 인상이 아니라 산출식으로 결정됩니다. 6개 축의 가중합으로 적합도를 계산하고, 모든 점수에 산출 근거를 함께 제시합니다.
+        </p>
+      </div>
+
+      <div class="grid g2" style="align-items:start;gap:28px">
+        <div class="card card--dark" style="padding:26px">
+          <div class="flex" style="margin-bottom:16px">
+            <div class="icon-chip icon-chip--dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 3H7a2 2 0 00-2 2v14a2 2 0 002 2h10a2 2 0 002-2V8l-5-5z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></div>
+            <div>
+              <h3 style="margin:0;font-size:1rem">AI 분석부</h3>
+              <p style="margin:0;font-size:.8rem;color:#8d9bb3">문서 구조화 · 공급기술 4축 평가</p>
+            </div>
+          </div>
+          <ul style="list-style:none;padding:0;margin:0;display:grid;gap:12px;font-size:.88rem">
+            <li><strong style="color:#fff">신청서 분석</strong> — 문제 유형 분류, 핵심 요구 추출, 검색 질의 생성, 리스크 태깅</li>
+            <li><strong style="color:#fff">설명서 분석</strong> — 기술성 / 기술성숙도(TRL) / 시장성 / 사업성 4축 점수 및 서술 근거</li>
+            <li><strong style="color:#fff">키워드 정규화</strong> — 도금·코팅·표면처리 등 유사어를 클러스터로 묶어 비교 가능하게 만듭니다</li>
+          </ul>
+          <div class="callout" style="background:rgba(43,89,255,.12);border-color:rgba(120,155,255,.3);color:#c3d3f7;margin-top:18px">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+            <div>시연 환경에서는 동일한 산출 구조를 브라우저에서 결정론적으로 재현합니다. 실제 서비스에서는 임베딩 기반 유사도와 LLM 판정이 결합됩니다.</div>
+          </div>
+        </div>
+
+        <div class="card card--dark" style="padding:26px">
+          <div class="flex" style="margin-bottom:16px">
+            <div class="icon-chip icon-chip--dark"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 13a5 5 0 007.1 0l1.4-1.4a5 5 0 00-7.1-7.1L10 5.9"/><path d="M14 11a5 5 0 00-7.1 0L5.5 12.4a5 5 0 007.1 7.1l1.4-1.4"/></svg></div>
+            <div>
+              <h3 style="margin:0;font-size:1rem">AI 매칭부 가중치</h3>
+              <p style="margin:0;font-size:.8rem;color:#8d9bb3">합계 100%</p>
+            </div>
+          </div>
+          <div class="bar-list" id="weightBars"></div>
+          <p style="font-size:.8rem;color:#8d9bb3;margin:16px 0 0">
+            기술 적합도에 가장 큰 비중을 두되, 성숙도·시장성·사업성을 함께 반영해 <strong style="color:#fff">"지금 적용 가능한 기술"</strong>을 우선합니다.
+          </p>
+        </div>
+      </div>
+
+      <div class="flex" style="margin-top:30px;gap:12px;flex-wrap:wrap">
+        <a class="btn btn--lg" href="matching.html">매칭 결과 상세 보기</a>
+        <a class="btn btn--ghost-light btn--lg" href="dashboard.html">통계 대시보드</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= 진행 현황 ================= -->
+  <section class="section">
+    <div class="wrap">
+      <div class="flex-between" style="margin-bottom:26px">
+        <div>
+          <span class="eyebrow eyebrow--teal">최근 진행</span>
+          <h2 style="margin-bottom:4px">등록된 기술수요와 매칭 현황</h2>
+          <p style="margin:0;color:var(--muted);font-size:.9rem">AI 분석이 완료된 수요를 기준으로 상위 매칭 결과를 보여드립니다.</p>
+        </div>
+        <a class="link-arrow" href="demands.html">전체 수요 보기</a>
+      </div>
+
+      <div class="table-wrap">
+        <table class="data">
+          <caption class="sr-only" style="position:absolute;left:-9999px">최근 기술수요 및 최우수 매칭 현황</caption>
+          <thead>
+            <tr>
+              <th scope="col">수요기업 / 과제</th>
+              <th scope="col">업종</th>
+              <th scope="col">진단</th>
+              <th scope="col">1순위 공급기술</th>
+              <th scope="col" style="text-align:right">적합도</th>
+              <th scope="col">상태</th>
+            </tr>
+          </thead>
+          <tbody id="recentRows">
+            <tr><td colspan="6" class="empty">데이터를 불러오는 중입니다…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FAQ ================= -->
+  <section class="section section--alt" id="faq">
+    <div class="wrap" style="max-width:880px">
+      <div class="section-head">
+        <span class="eyebrow">자주 묻는 질문</span>
+        <h2>도입 전에 확인하는 질문</h2>
+      </div>
+      <div class="stack" id="faqList"></div>
+    </div>
+  </section>
+
+  <!-- ================= CTA ================= -->
+  <section class="section" style="padding-bottom:96px">
+    <div class="wrap">
+      <div class="card card--pad-lg" style="background:linear-gradient(135deg,#0b1221,#1a2540);border-color:#24304a;color:#b9c5d8;padding:48px">
+        <div class="split" style="gap:32px;align-items:center">
+          <div>
+            <span class="eyebrow eyebrow--dark">시작하기</span>
+            <h2 style="color:#fff;margin-bottom:12px">기술 문제를 진단받고,<br>맞는 기술을 확인하세요</h2>
+            <p style="margin-bottom:0;max-width:52ch">수요신청서를 등록하면 AI 분석을 거쳐 등급별 매칭 후보와 산출 근거를 확인할 수 있습니다.</p>
+          </div>
+          <div class="grid g2" style="gap:12px">
+            <a class="btn btn--lg btn--block" href="demands.html#write" style="grid-column:1/-1">기술수요신청서 작성</a>
+            <a class="btn btn--ghost-light btn--block" href="supplies.html#register">공급기술 등록</a>
+            <a class="btn btn--ghost-light btn--block" href="diagnosis.html">전문가 진단 보기</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/match-engine.js"></script>
+<script src="js/home.js"></script>
+</body>
+</html>

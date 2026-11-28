@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>연계 지원정책 — 테크매치 TechMatch</title>
+<meta name="description" content="매칭된 기술분야·업종·목표 TRL을 기준으로 현재 신청 가능한 국책과제와 정책자금을 찾아 지원 규모와 요건, 접수 일정을 함께 제시합니다.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b59ff'/%3E%3Cpath d='M10 16h12M17 11l5 5-5 5' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="policies">
+<header data-site-header></header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="위치"><a href="index.html">홈</a><span>/</span><span>연계 지원정책</span></nav>
+      <span class="eyebrow eyebrow--teal">매칭 이후 · 자금 연계</span>
+      <h1>연계 지원정책</h1>
+      <p class="lead">
+        기술이전은 <strong>기술을 찾는 일</strong>에서 끝나지 않습니다. 매칭된 기술분야·업종·목표 TRL·예산 규모를 대조해
+        지금 신청할 수 있는 <strong>국책과제·정책자금·사업화지원·세제지원</strong>을 함께 제시합니다.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+
+      <!-- 기업 기준 선택 -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="flex-between" style="gap:18px;align-items:flex-start;flex-wrap:wrap">
+          <div style="flex:1 1 320px;min-width:0">
+            <label class="label" for="polDemand">기준 기술수요신청서</label>
+            <select id="polDemand" style="max-width:720px"></select>
+            <p class="hint" style="margin-top:6px">선택한 신청서의 기술분야·업종·목표 TRL·예산으로 지원사업 적합도를 계산합니다.</p>
+          </div>
+          <div class="flex" style="gap:8px;align-items:flex-end;flex:0 0 auto">
+            <a class="btn btn--ghost" href="matching.html">AI 매칭으로</a>
+            <button class="btn" type="button" id="polRun">적합도 계산</button>
+          </div>
+        </div>
+        <div id="polBrief" style="margin-top:16px"></div>
+      </div>
+
+      <div id="polStripHost"></div>
+
+      <!-- 필터 -->
+      <div class="list-tools">
+        <div class="seg" role="group" aria-label="유형 필터" id="polFilters">
+          <button type="button" data-type="all" aria-pressed="true">전체</button>
+          <button type="button" data-type="국책과제" aria-pressed="false">국책과제</button>
+          <button type="button" data-type="정책자금" aria-pressed="false">정책자금</button>
+          <button type="button" data-type="사업화지원" aria-pressed="false">사업화지원</button>
+          <button type="button" data-type="세제지원" aria-pressed="false">세제지원</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label class="sr-only" for="polSearch">지원사업 검색</label>
+          <input type="search" id="polSearch" placeholder="사업명·주관기관·키워드 검색">
+        </div>
+        <span class="list-tools__count" id="polCount"></span>
+      </div>
+
+      <div id="polList" class="grid g2" style="gap:16px;align-items:start"></div>
+      <div class="pager" id="polPager"></div>
+
+      <div id="polDetail" style="margin-top:28px"></div>
+
+      <!-- 안내 -->
+      <div class="divider-label" style="margin-top:36px">연계 원칙</div>
+      <div class="grid g2" style="gap:16px">
+        <div class="card">
+          <h3 class="card__title" style="margin-bottom:10px">기술이전 비용 구조와 자금 조합</h3>
+          <dl class="kv" style="font-size:.84rem">
+            <div><dt>착수금</dt><dd>계약 즉시 지급. <strong>정책자금(융자)</strong>으로 충당하는 경우가 많습니다.</dd></div>
+            <div><dt>경상기술료</dt><dd>매출 연동 지속 지급. 사업화 매출 발생 후 부담 구조로 협상합니다.</dd></div>
+            <div><dt>설비·공정 개조</dt><dd><strong>스마트공장·시설자금</strong> 대상. 구축비의 50% 내외 지원.</dd></div>
+            <div><dt>추가 개발</dt><dd>TRL 격차가 클 때 <strong>국책 R&D</strong>로 후속 개발비를 확보합니다.</dd></div>
+          </dl>
+        </div>
+        <div class="card">
+          <h3 class="card__title" style="margin-bottom:10px">검토 순서</h3>
+          <div class="stack" style="font-size:.85rem;line-height:1.7">
+            <div><strong>1. 접수 시기 확인</strong> — 요건이 맞아도 접수 기간이 지나면 다음 차수까지 기다려야 합니다.</div>
+            <div><strong>2. 요건 적합성 점검</strong> — 연구조직 보유, 매출 규모, 지역, TRL 구간을 먼저 확인합니다.</div>
+            <div><strong>3. 자부담 확보</strong> — 국책과제는 총 사업비의 25% 내외 자부담이 필요합니다.</div>
+            <div><strong>4. 중복성 검토</strong> — 동일 과제로 유사 사업에 중복 신청하면 선정이 취소될 수 있습니다.</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="pol-disclaimer" style="margin-top:16px">
+        <strong>시연 데이터 안내</strong> — 본 페이지의 지원사업은 서비스 구조 확인용 <strong>예시 데이터</strong>입니다.
+        실제 공고 여부·접수 기간·지원 한도·요건은
+        <a href="https://www.bizinfo.go.kr" target="_blank" rel="noopener">기업마당(bizinfo.go.kr)</a>,
+        <a href="https://www.iris.go.kr" target="_blank" rel="noopener">IRIS(iris.go.kr)</a>,
+        각 주관기관 공고에서 반드시 확인하세요.
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/match-engine.js"></script>
+<script src="js/policies.js"></script>
+</body>
+</html>

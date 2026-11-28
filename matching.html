@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI 매칭 — 테크매치 TechMatch</title>
+<meta name="description" content="AI 분석부가 구조화한 기술수요와 공급기술을 6개 축 가중합으로 매칭합니다. 점수 산출 근거와 리스크를 함께 확인하세요.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b59ff'/%3E%3Cpath d='M10 16h12M17 11l5 5-5 5' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="matching">
+<header data-site-header></header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="위치"><a href="index.html">홈</a><span>/</span><span>AI 매칭</span></nav>
+      <span class="eyebrow">AI 매칭부</span>
+      <h1>AI 매칭 결과</h1>
+      <p class="lead">기술수요신청서를 선택하면 공급기술을 적합도 순으로 정렬합니다. 각 후보는 6개 축의 점수와 산출 근거, 리스크를 함께 제시합니다.</p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+
+      <!-- 수요 선택 -->
+      <div class="card" style="margin-bottom:24px">
+        <div class="flex-between" style="gap:18px;align-items:flex-start">
+          <div style="flex:1;min-width:0">
+            <label class="label" for="demandSelect">매칭 기준 기술수요신청서</label>
+            <select id="demandSelect" style="max-width:760px"></select>
+          </div>
+          <div class="flex" style="gap:8px;align-items:flex-end">
+            <button class="btn" type="button" id="runMatch">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round"><path d="M12 3l1.9 5.1L19 10l-5.1 1.9L12 17l-1.9-5.1L5 10l5.1-1.9L12 3z"/></svg>
+              매칭 실행
+            </button>
+            <button class="btn btn--ghost" type="button" id="printMatch">인쇄</button>
+          </div>
+        </div>
+        <div id="demandBrief" style="margin-top:18px"></div>
+      </div>
+
+      <!-- 실행 전 안내 -->
+      <div id="matchIntro"></div>
+
+      <!-- 결과 -->
+      <div id="matchResults" hidden></div>
+
+    </div>
+  </section>
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/match-engine.js"></script>
+<script src="js/matching.js"></script>
+</body>
+</html>

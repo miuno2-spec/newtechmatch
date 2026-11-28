@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>대시보드 — 테크매치 TechMatch</title>
+<meta name="description" content="기술수요·공급기술 등록 현황, 매칭 성사율, 기술 분야 분포, AI 평가 점수 분포를 한눈에 확인합니다.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b59ff'/%3E%3Cpath d='M10 16h12M17 11l5 5-5 5' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="dashboard">
+<header data-site-header></header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="위치"><a href="index.html">홈</a><span>/</span><span>대시보드</span></nav>
+      <div class="flex-between" style="align-items:flex-end">
+        <div>
+          <span class="eyebrow">플랫폼 현황</span>
+          <h1>운영 대시보드</h1>
+          <p class="lead">등록·분석·매칭 현황을 지표로 확인합니다. 브라우저에 저장된 신규 등록분도 함께 집계됩니다.</p>
+        </div>
+        <div class="flex no-print" style="gap:8px">
+          <a class="btn btn--ghost btn--sm" href="demands.html#write">수요 등록</a>
+          <a class="btn btn--teal btn--sm" href="supplies.html#register">기술 등록</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+
+      <!-- KPI -->
+      <div class="kpi-grid" style="margin-bottom:20px" id="kpiGrid"></div>
+
+      <!-- 차트 1열 -->
+      <div class="grid g2" style="gap:20px;margin-bottom:20px;align-items:start">
+        <div class="card">
+          <div class="card__head" style="margin-bottom:8px">
+            <div>
+              <h3 class="card__title">기술 분야별 분포</h3>
+              <p class="card__sub">수요 과제와 공급기술의 분야 구성</p>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="fieldChart" role="img" aria-label="기술 분야별 수요·공급 분포 차트"></canvas></div>
+        </div>
+
+        <div class="card">
+          <div class="card__head" style="margin-bottom:8px">
+            <div>
+              <h3 class="card__title">AI 종합 평가 점수 분포</h3>
+              <p class="card__sub">공급기술 10건의 4축 가중합</p>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="scoreChart" role="img" aria-label="공급기술 AI 종합 평가 점수 막대 차트"></canvas></div>
+        </div>
+      </div>
+
+      <!-- 차트 2열 -->
+      <div class="grid g2" style="gap:20px;margin-bottom:20px;align-items:start">
+        <div class="card">
+          <div class="card__head" style="margin-bottom:8px">
+            <div>
+              <h3 class="card__title">기술성숙도(TRL) 분포</h3>
+              <p class="card__sub">공급기술의 TRL 구간별 건수</p>
+            </div>
+          </div>
+          <div class="chart-box chart-box--sm"><canvas id="trlChart" role="img" aria-label="기술성숙도 TRL 분포 차트"></canvas></div>
+        </div>
+
+        <div class="card">
+          <div class="card__head" style="margin-bottom:8px">
+            <div>
+              <h3 class="card__title">매칭 적합도 사분면</h3>
+              <p class="card__sub">수요별 1순위 매칭 점수 (진단 여부 표시)</p>
+            </div>
+          </div>
+          <div class="chart-box chart-box--sm"><canvas id="matchChart" role="img" aria-label="수요별 최우수 매칭 적합도 차트"></canvas></div>
+        </div>
+      </div>
+
+      <!-- 진단 효과 -->
+      <div class="grid g2" style="gap:20px;margin-bottom:20px;align-items:start">
+        <div class="card card--pad-lg">
+          <h3 class="card__title" style="margin-bottom:4px">전문가 진단의 효과</h3>
+          <p class="card__sub" style="margin-bottom:18px">진단 기반 신청서와 직접 작성 신청서의 평균 1순위 적합도 비교</p>
+          <div id="diagEffect"></div>
+        </div>
+        <div class="card card--pad-lg">
+          <h3 class="card__title" style="margin-bottom:4px">상위 매칭 기술</h3>
+          <p class="card__sub" style="margin-bottom:14px">1순위로 선택된 횟수가 많은 공급기술</p>
+          <div id="topSupplies"></div>
+        </div>
+      </div>
+
+      <!-- 활동 -->
+      <div class="card card--pad-lg">
+        <div class="card__head">
+          <div>
+            <h3 class="card__title">최근 활동</h3>
+            <p class="card__sub">수요 접수 · 진단 · 분석 · 매칭 확정 이벤트</p>
+          </div>
+          <span class="badge badge--outline">최근 8건</span>
+        </div>
+        <div class="stack" id="activityList" style="gap:0"></div>
+      </div>
+
+      <div class="callout callout--info" style="margin-top:20px">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M12 8h.01M11 12h1v5h1"/></svg>
+        <div>본 대시보드는 브라우저에 저장된 데이터를 실시간 집계합니다. <strong>수요·기술을 새로 등록하면 지표가 즉시 반영</strong>됩니다. 시연 환경이므로 서버 집계가 아닌 클라이언트 계산입니다.</div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/match-engine.js"></script>
+<script src="js/dashboard.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>계약 · 실시 협의 — 테크매치 TechMatch</title>
+<meta name="description" content="AI 매칭 이후 NDA 체결부터 조건 제안·협의·계약 체결까지 기술이전 거래 트랙을 관리합니다.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%232b59ff'/%3E%3Cpath d='M10 16h12M17 11l5 5-5 5' stroke='white' stroke-width='2.4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+</head>
+<body data-page="contracts">
+<header data-site-header></header>
+
+<main id="main">
+  <section class="page-head">
+    <div class="wrap">
+      <nav class="crumbs" aria-label="위치"><a href="index.html">홈</a><span>/</span><span>계약 · 실시 협의</span></nav>
+      <span class="eyebrow">매칭 이후</span>
+      <h1>계약 · 실시 협의 트랙</h1>
+      <p class="lead">
+        매칭 결과는 거래의 시작입니다. <strong>NDA 체결 → 조건 제안 → 조건 협의 → 내부 승인 → 계약 체결</strong>
+        5단계로 실시권 협의를 진행하고, 각 단계의 진행 상태와 조건을 한 화면에서 관리합니다.
+      </p>
+    </div>
+  </section>
+
+  <section class="section section--tight">
+    <div class="wrap">
+
+      <div class="grid g4" id="ctKpi" style="margin-bottom:26px"></div>
+
+      <div class="list-tools">
+        <div class="seg" role="group" aria-label="단계 필터" id="ctFilters">
+          <button type="button" data-stage="all" aria-pressed="true">전체</button>
+          <button type="button" data-stage="nda" aria-pressed="false">NDA</button>
+          <button type="button" data-stage="proposal" aria-pressed="false">조건 제안</button>
+          <button type="button" data-stage="negotiate" aria-pressed="false">조건 협의</button>
+          <button type="button" data-stage="review" aria-pressed="false">내부 승인</button>
+          <button type="button" data-stage="signed" aria-pressed="false">계약 체결</button>
+        </div>
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+          <label class="sr-only" for="ctSearch">계약 검색</label>
+          <input type="search" id="ctSearch" placeholder="기업·기술·대학으로 검색">
+        </div>
+        <span class="list-tools__count" id="ctCount"></span>
+      </div>
+
+      <div id="ctList" class="stack" style="gap:16px"></div>
+      <div id="ctDetail" style="margin-top:26px"></div>
+
+      <div class="divider-label" style="margin-top:34px">트랙 진행 원칙</div>
+      <div class="grid g2" style="gap:16px">
+        <div class="card">
+          <h3 class="card__title" style="margin-bottom:10px">단계별 필수 조건</h3>
+          <div class="stack" style="font-size:.85rem;line-height:1.7">
+            <div><strong>NDA 체결</strong> — 기술 자료 교환 전 양방향 서명이 선행되어야 합니다. NDA 없이 상세 자료를 제공하지 않습니다.</div>
+            <div><strong>조건 제안</strong> — 실시권 형태(통상/전용), 착수금, 경상기술료, 정산 주기를 명시합니다.</div>
+            <div><strong>조건 협의</strong> — 조정 사유와 합의 내용을 모두 기록합니다. 구두 합의는 효력이 없습니다.</div>
+            <div><strong>내부 승인</strong> — 대학 TLO와 기업 양측 결재가 완료되어야 체결로 진행됩니다.</div>
+          </div>
+        </div>
+        <div class="card">
+          <h3 class="card__title" style="margin-bottom:10px">실시권 형태 안내</h3>
+          <dl class="kv" style="font-size:.84rem">
+            <div><dt>통상실시권</dt><dd>다수 실시 허용. 초기 비용이 낮고 확장 부담이 적습니다.</dd></div>
+            <div><dt>전용실시권</dt><dd>특정 범위 내 독점. 착수금이 높지만 시장 선점에 유리합니다.</dd></div>
+            <div><dt>공동개발</dt><dd>TRL이 낮은 기술에 적합. 개발비 분담과 성과 배분을 별도 합의합니다.</dd></div>
+          </dl>
+        </div>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<footer data-site-footer></footer>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+<script src="js/match-engine.js"></script>
+<script src="js/contracts.js"></script>
+</body>
+</html>
